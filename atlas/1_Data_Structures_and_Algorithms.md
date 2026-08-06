@@ -35,6 +35,7 @@ Start Date: 19/06
 | [Linear Queues](/content/data_structures/queues/linear_queue.py)                          | [Notes](/content/data_structures/queues/LINEAR_QUEUE.md)           |
 | [Linked list Queue](/content/data_structures/queues/ll_queue.py)                          | [Notes](/content/data_structures/queues/LL_QUEUE.md)               |
 | [Circular Queues](/content/data_structures/queues/circular_queue.py)                      | [Notes](/content/data_structures/queues/CIRCULAR_QUEUE.md)         |
+| [Dequeue](/content/data_structures/queues/dequeue.py)                                     | [Notes](/content/data_structures/queues/DEQUEUE.md)                |
 
 | Sorting Algorithms | Iterative                                               | Recursive |
 |--------------------|---------------------------------------------------------| --------- |
