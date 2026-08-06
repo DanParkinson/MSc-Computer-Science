@@ -32,6 +32,9 @@ Start Date: 19/06
 | ----------------------------------------------------------------------------------------- | ------------------------------------------------------------------ |
 | [Array based Stack](/content/data_structures/stacks/stack.py)                             | [Notes](/content/data_structures/stacks/STACK.md)                  |
 | [Linked list stack](/content/data_structures/stacks/ll_stack.py)                          | [Notes](/content/data_structures/stacks/LL_STACK.md)               |
+| [Linear Queues](/content/data_structures/queues/linear_queue.py)                          | [Notes](/content/data_structures/queues/LINEAR_QUEUE.md)           |
+| [Linked list Queue](/content/data_structures/queues/ll_queue.py)                          | [Notes](/content/data_structures/queues/LL_QUEUE.md)               |
+| [Circular Queues](/content/data_structures/queues/circular_queue.py)                      | [Notes](/content/data_structures/queues/CIRCULAR_QUEUE.md)         |
 
 | Sorting Algorithms | Iterative                                               | Recursive |
 |--------------------|---------------------------------------------------------| --------- |
