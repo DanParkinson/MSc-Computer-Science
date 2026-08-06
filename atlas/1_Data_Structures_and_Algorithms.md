@@ -49,6 +49,20 @@ Start Date: 19/06
 | [AVL Tree](/content/data_structures/trees/avl_tree.py)       | [Notes](/content/data_structures/trees/AVL_TREES.md)         | [Operations](/content/algorithms/trees/avl_operations.py)         |
 | Red-Black Tree                                               | TO-DO                                                        |                                                                   |
 
+| Non-Linear Data Structure - Maps, Sets & Hash Tables                                              | Notes                                                                        |
+|---------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------|
+| [Hash Function](/content/algorithms/hash_map_sets/hash_func.py)                                   | [Note](/content/algorithms/hash_map_sets/HASH_FUNC.md)                       |
+| [Hash Table (Separate Chaining)](/content/data_structures/hash_maps_sets/hash_table_sep_chain.py) | [Note](/content/data_structures/hash_maps_sets/HASH_TABLE_SEP_CHAIN.md)      |
+| Hash Table (Open Addressing) TO DO                                                                | [Note](/content/data_structures/hash_maps_sets/HASH_TABLE_OPEN_ADDRESS.md)   |
+
+| Searching Algorithms | Notes | Algorithms |
+|----------------------|-------|------------|
+| Linear Search        |       |            |
+| Binary Search        |       |            |
+| Jump Search          |       |            |
+| Interpolation Search |       |            |
+| Exponential Search   |       |            |
+
 | Sorting Algorithms | Iterative                                               | Recursive |
 |--------------------|---------------------------------------------------------| --------- |
 | Bubble Sort        | [Code](/content/algorithms/sort/bubble_sort_iter.py)    |           |
