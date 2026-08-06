@@ -36,6 +36,18 @@ Start Date: 19/06
 | [Linked list Queue](/content/data_structures/queues/ll_queue.py)                          | [Notes](/content/data_structures/queues/LL_QUEUE.md)               |
 | [Circular Queues](/content/data_structures/queues/circular_queue.py)                      | [Notes](/content/data_structures/queues/CIRCULAR_QUEUE.md)         |
 | [Dequeue](/content/data_structures/queues/dequeue.py)                                     | [Notes](/content/data_structures/queues/DEQUEUE.md)                |
+| [Singly linked list](/content/data_structures/linked_list/s_linked_list.py)               | [Notes](/content/data_structures/linked_list/S_LINKED_LIST.md)     |
+| [Doubly linked list](/content/data_structures/linked_list/d_linked_list.py)               | [Notes](/content/data_structures/linked_list/D_LINKED_LIST.md)     |
+| [Circular Singly linked list](/content/data_structures/linked_list/cs_linked_list.py)     | [Notes](/content/data_structures/linked_list/CS_LINKED_LIST.md)    |
+| [Circular Doubly linked list](/content/data_structures/linked_list/cd_linked_list.py)     | [Notes](/content/data_structures/linked_list/CD_LINKED_LIST.md)    |
+
+| Non-Linear Data Structure - Trees                            | Notes                                                        | Algorithms                                                        |
+| ------------------------------------------------------------ | ------------------------------------------------------------ | ----------------------------------------------------------------- |
+| Tree Terminology                                             | [Notes](/content/data_structures/trees/TREE_TERMS.md)        |                                                                   |
+| [Binary Tree](/content/data_structures/trees/binary_tree.py) | [Notes](/content/data_structures/trees/BINARY_TREE.md)       | [Traversals](/content/algorithms/trees/binary_tree_traversals.py) |
+| Binary Search Tree                                           | [Notes](/content/data_structures/trees/BINARY_SEARCH_TREE.md)| [CRUD](/content/algorithms/trees/bs_tree_crud.py)                 |
+| [AVL Tree](/content/data_structures/trees/avl_tree.py)       | [Notes](/content/data_structures/trees/AVL_TREES.md)         | [Operations](/content/algorithms/trees/avl_operations.py)         |
+| Red-Black Tree                                               | TO-DO                                                        |                                                                   |
 
 | Sorting Algorithms | Iterative                                               | Recursive |
 |--------------------|---------------------------------------------------------| --------- |
