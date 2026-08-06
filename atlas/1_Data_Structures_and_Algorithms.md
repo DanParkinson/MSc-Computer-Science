@@ -1,0 +1,40 @@
+# Data Strucutres & Algorithms
+
+Code: COM00141M
+Start Date: 19/06
+
+## Navigation
+
+- [Back to Main README](../README.md)
+
+## Overview
+
+| Week | Title                                                           | Start Date |
+| ---- | --------------------------------------------------------------- | ---------- |
+| 1    | Algorithms, Problem Solving                                     | 29/06      |
+| 2    | Data Structures, Search, Flow-Control                           | 06/07      |
+| 3    | Pseudo-Code, Asymptotic Analysis, Big - O, Functions            | 13/07      |
+| 4    | Linear Abstract Data Structures, Classes and Data Encapsulation | 20/07      |
+| 5    | Non-Linear Data  - Trees                                        | 27/07      |
+| 6    | Sorting, Divide and Conquer Algorithms, Error Handling          | 03/08      |
+| 7    | Non-Linear Data Structures - Graphs                             | 10/08      |
+
+### Module Learning Outcomes
+
+| Learning Outcome                                            | MLO  |
+| ----------------------------------------------------------- | ---- |
+| Express a problem solution algorithmically using pseudocode | MLO1 |
+| Analyse the time complexity of an algorithm                 | MLO2 |
+| Construct computer programs to implement algorithms         | MLO3 |
+| Test a computer program against the specification           | MLO4 |
+
+| Linear Data Structures                                                                    | Notes                                                              |
+| ----------------------------------------------------------------------------------------- | ------------------------------------------------------------------ |
+| [Array based Stack](/content/data_structures/stacks/stack.py)                             | [Notes](/content/data_structures/stacks/STACK.md)                  |
+| [Linked list stack](/content/data_structures/stacks/ll_stack.py)                          | [Notes](/content/data_structures/stacks/LL_STACK.md)               |
+
+| Sorting Algorithms | Iterative                                               | Recursive |
+|--------------------|---------------------------------------------------------| --------- |
+| Bubble Sort        | [Code](/content/algorithms/sort/bubble_sort_iter.py)    |           |
+| Selection Sort     | [Code](/content/algorithms/sort/selection_sort_iter.py) |           |
+| Insertion Sort     | [Code](/content/algorithms/sort/insertion_sort_iter.py) |           |
