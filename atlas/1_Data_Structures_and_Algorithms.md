@@ -68,14 +68,13 @@ Start Date: 19/06
 | [Binary Heap](/content/data_structures/heaps/heaps.py)             | [Notes](/content/data_structures/heaps/HEAPS.md)          | [Algorithms](/content/algorithms/heaps/heaps.py) |
 | [Priority Queue](/content/data_structures/heaps/priority_queue.py) | [Notes](/content/data_structures/heaps/PRIORITY_QUEUE.md) |                                                  |
 
-
 ## Algorithms
 
-| Divide and Conquer          | Notes | Algorithms |
-|-----------------------------|-------|------------|
-| Divide and Conquer Strategy |       |            |
-| Merge Sort                  |       |            |
-| Quick Sort                  |       |            |
+| Divide and Conquer                                    | Notes |
+|-------------------------------------------------------|-------|
+| Divide and Conquer Strategy                           |       |
+| [Merge Sort](/content/algorithms/sort/merge_sort.py)  |       |
+| Quick Sort                                            |       |
 
 ---
 
