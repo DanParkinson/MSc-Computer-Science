@@ -74,7 +74,7 @@ Start Date: 19/06
 |-------------------------------------------------------|-------|
 | Divide and Conquer Strategy                           |       |
 | [Merge Sort](/content/algorithms/sort/merge_sort.py)  |       |
-| Quick Sort                                            |       |
+| [Quick Sort](/content/algorithms/sort/quick_sort.py)  |       |
 
 ---
 
