@@ -28,6 +28,14 @@ Start Date: 19/06
 | Construct computer programs to implement algorithms         | MLO3 |
 | Test a computer program against the specification           | MLO4 |
 
+## Theory
+
+| Practice                                                             | Notes                                       |
+| -------------------------------------------------------------------- | ------------------------------------------- |
+| [Time Complexity Comparisons](/content/theory/time_complexity_qs.md) | [Notes](/content/theory/time_complexity.md) |
+| [Exact Loop analysis](/content/theory/exact_loop_analysis_qs.md)     | [Notes](/content/theory/exact_loop_analysis.md) |
+| [Combining Algorithms](/content/theory/combining_algorithms_qs.md)   | |
+| | [Notes](/content/theory/choosing_algorithms.md) |
 ## Data Structures
 
 | Linear Data Structures                                                                    | Notes                                                              |
@@ -72,7 +80,6 @@ Start Date: 19/06
 
 | Divide and Conquer                                    | Notes |
 |-------------------------------------------------------|-------|
-| Divide and Conquer Strategy                           |       |
 | [Merge Sort](/content/algorithms/sort/merge_sort.py)  |       |
 | [Quick Sort](/content/algorithms/sort/quick_sort.py)  |       |
 
