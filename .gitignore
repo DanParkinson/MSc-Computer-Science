@@ -1,6 +1,12 @@
 # Licensed course readings: personal use only, do not publish
 extracts/
 
+# Books: copyrighted, keep local only
+content/books/
+
+# Data analysis assignments: keep private
+content/dba/
+
 # Python
 __pycache__/
 *.py[cod]
